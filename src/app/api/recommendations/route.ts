@@ -273,7 +273,7 @@ async function buildUserPreferenceVector(userId: string) {
 
   // Also add preferences from UserPreference model
   if (preference?.preferredCategories) {
-    preference.preferredCategories.forEach((category) => {
+    preference.preferredCategories.forEach((category: string) => {
       categoryCounts.set(category, (categoryCounts.get(category) || 0) + 2);
     });
   }
